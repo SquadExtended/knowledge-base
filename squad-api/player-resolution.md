@@ -23,6 +23,7 @@ https://api.epicgames.dev/lobby/v1/5dee4062a90b42cd98fcad618b6636c2/lobbies/filt
     }
   ]
 }
+```
 
 The response will contain a list of sessions, each with a roster of `USERID_s` attributes. These are the players' EOS Product IDs.
 
